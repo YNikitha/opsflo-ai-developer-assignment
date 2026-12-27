@@ -1,0 +1,50 @@
+[
+  {
+    "id": 6,
+    "complaint": "Coolant is dripping directly onto an open junction box on the conveyor motor",
+    "category": "Electrical",
+    "priority": "High",
+    "reasoning": "Fluid dripping onto an open junction box presents a severe electrical hazard and potential short circuit, warranting high priority.",
+    "created_at": "2026-12-27T13:25:56.984617+00:00"
+  },
+  {
+    "id": 5,
+    "complaint": "Machine suddenly stopped working due to overheating",
+    "category": "Electrical",
+    "priority": "High",
+    "reasoning": "The equipment has completely stopped due to overheating, representing a high-priority hazard often associated with electrical or severe mechanical faults.",
+    "created_at": "2026-12-27T13:25:44.095849+00:00"
+  },
+  {
+    "id": 4,
+    "complaint": "Temperature sensor is not displaying readings",
+    "category": "Sensor",
+    "priority": "Medium",
+    "reasoning": "The issue involves a temperature sensor failing to provide readings, impacting monitoring capabilities while the machine may still be running.",
+    "created_at": "2026-12-27T13:25:29.597919+00:00"
+  },
+  {
+    "id": 3,
+    "complaint": "Conveyor belt is making unusual grinding noises",
+    "category": "Mechanical",
+    "priority": "Medium",
+    "reasoning": "The conveyor belt is experiencing an unusual grinding noise, indicating a mechanical issue while the machine is still running.",
+    "created_at": "2026-12-27T13:25:15.277209+00:00"
+  },
+  {
+    "id": 2,
+    "complaint": "Motor wiring is damaged and there is a burning smell",
+    "category": "Electrical",
+    "priority": "High",
+    "reasoning": "Damaged motor wiring and a burning smell indicate a severe electrical fault and safety hazard.",
+    "created_at": "2026-12-27T13:25:00.829217+00:00"
+  },
+  {
+    "id": 1,
+    "complaint": "Something feels off with the machine",
+    "category": "Unknown",
+    "priority": "Low",
+    "reasoning": "The complaint is too vague to determine a specific fault type or operational impact.",
+    "created_at": "2026-12-27T13:23:37.685790+00:00"
+  }
+]

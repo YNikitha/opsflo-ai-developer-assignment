@@ -1,0 +1,6 @@
+Something feels off with the machine
+Motor wiring is damaged and there is a burning smell
+Conveyor belt is making unusual grinding noises
+Temperature sensor is not displaying readings
+Machine suddenly stopped working due to overheating
+Coolant is dripping directly onto an open junction box on the conveyor motor
