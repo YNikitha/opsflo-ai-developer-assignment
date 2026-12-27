@@ -1,0 +1,59 @@
+[
+  {
+    "user_query": "Calculate the downtime cost for 8 hours at 1500 per hour",
+    "selected_tool": "calculate_downtime",
+    "arguments": {
+      "cost_per_hour": 1500,
+      "hours": 8
+    },
+    "status": "success",
+    "final_result": {
+      "hours": 8.0,
+      "cost_per_hour": 1500.0,
+      "total_cost": 12000.0,
+      "currency": "INR"
+    }
+  },
+  {
+    "user_query": "What is the capital of France?",
+    "selected_tool": null,
+    "arguments": null,
+    "status": "no_tool_called",
+    "final_result": "The capital of France is Paris."
+  },
+  {
+    "user_query": "Estimate repair cost with 5000 for parts and 3000 for labor",
+    "selected_tool": "estimate_repair_cost",
+    "arguments": {
+      "labor_cost": 3000,
+      "parts_cost": 5000
+    },
+    "status": "success",
+    "final_result": {
+      "parts_cost": 5000.0,
+      "labor_cost": 3000.0,
+      "total_repair_cost": 8000.0,
+      "currency": "INR"
+    }
+  },
+  {
+    "user_query": "Summarize this maintenance report: The main hydraulic press experienced a sudden pressure drop at 10 AM. Technicians inspected the intake valve and discovered a cracked rubber seal. The seal was replaced, pressure was restored to normal operating levels, and the machine resumed production after 2 hours.",
+    "selected_tool": "generate_summary",
+    "arguments": {
+      "report_text": "The main hydraulic press experienced a sudden pressure drop at 10 AM. Technicians inspected the intake valve and discovered a cracked rubber seal. The seal was replaced, pressure was restored to normal operating levels, and the machine resumed production after 2 hours."
+    },
+    "status": "success",
+    "final_result": {
+      "summary": "The main hydraulic press experienced a sudden pressure drop at 10 AM. Technicians inspected the intake valve and discovered a cracked rubber seal.",
+      "original_word_count": 42,
+      "summary_word_count": 23
+    }
+  },
+  {
+    "user_query": "Calculate downtime for -5 hours at 2000 per hour",
+    "selected_tool": null,
+    "arguments": null,
+    "status": "no_tool_called",
+    "final_result": "Downtime hours cannot be negative. Please provide a valid positive number of hours for the calculation."
+  }
+]
